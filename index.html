@@ -35,7 +35,7 @@
     </nav>
     <div class="site-header__side">
       <a class="phone" href="tel:+13129440199" data-phone>(312) 944-0199</a>
-      <a class="btn btn--red btn--sm" href="#reserve">Ask for a table</a>
+      <a class="btn btn--red btn--sm" href="#reserve">Book a table</a>
     </div>
   </div>
 </header>
@@ -47,9 +47,9 @@
     <div class="hero">
       <div class="wrap hero__in">
         <div class="card-menu">
-          <p class="eyebrow">Gold Coast, Chicago</p>
+          <p class="eyebrow">Casual Italian, Gold Coast, since 1995</p>
           <h1 id="h-home" tabindex="-1">Mario's <em>Table</em></h1>
-          <p class="lede">Italian dinner at 21 W Goethe Street, cooked by chef Mario Stefanini. Pastas, veal, seafood, pizza and a full bar, Monday to Saturday.</p>
+          <p class="lede">Owner Mario Stefanini is in the house most nights. Pasta, veal, seafood, pizza, fine wine and a cozy bar at 21 W Goethe Street, Monday to Saturday.</p>
           <p class="status" data-status aria-live="polite">Dinner Monday to Saturday, 4:30 pm to 10:30 pm</p>
           <div class="btnrow">
             <a class="btn btn--green" href="#menu">See the menu</a>
@@ -59,7 +59,7 @@
 
         <form class="check check--quick" id="quick-form" novalidate aria-labelledby="quick-title">
           <div class="check__head">
-            <p class="check__title" id="quick-title">Ask for a table</p>
+            <p class="check__title" id="quick-title">Book a table</p>
             <p class="check__no" aria-hidden="true">No. 0021</p>
           </div>
           <div class="check__row">
@@ -75,8 +75,8 @@
             <select id="q-time" name="time"></select>
           </div>
           <p class="check__error" id="q-error" role="alert" hidden></p>
-          <button type="submit" class="btn btn--red btn--block">Next: your name and number</button>
-          <p class="check__fine">A request, not a confirmed booking. The restaurant confirms by phone.</p>
+          <button type="submit" class="btn btn--red btn--block">Find a table</button>
+          <p class="check__fine" id="q-fine">Up to 6 guests: opens the restaurant's own online booking on Toast. 7 or more: you send a request and the restaurant calls you.</p>
         </form>
       </div>
     </div>
@@ -99,6 +99,39 @@
           <p class="fact__k">Address</p>
           <p class="fact__v">21 W Goethe St, Suite 1-A<br>Chicago, IL 60610</p>
         </div>
+      </div>
+    </div>
+
+    <div class="band band--story">
+      <div class="wrap story">
+        <figure class="photo photo--wide">
+          <img src="img/mario.webp" alt="Mario Stefanini raising a glass of red wine at the bar, in front of the wine rack" width="1102" height="775">
+        </figure>
+        <div class="story__text">
+          <p class="eyebrow">Pull up a seat at his table</p>
+          <h2>A Gold Coast favorite since 1995</h2>
+          <p>Mario Stefanini invites you to pull up a seat at his table: authentic Italian food, fine wine and a cozy bar. Mario is in the house most nights, greeting old friends and making new ones.</p>
+          <p class="small">From the restaurant's own About page. NBC featured the restaurant in 2007.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="band band--check">
+      <div class="wrap specials">
+        <div class="specials__head">
+          <p class="eyebrow">On the specials board</p>
+          <h2>This week at the table</h2>
+          <p class="small">As posted on mariostable.com on December 5, 2026. The board changes, so the live site would pull it from one place the restaurant edits.</p>
+          <p class="tuesday"><strong>Tuesdays:</strong> Two-fer Tuesdays. <span class="small">Details to come from the restaurant.</span></p>
+        </div>
+        <ul class="dishes specials__list">
+          <li><div class="dish__top"><h3>Almond-Crusted Tilapia</h3><span class="dots" aria-hidden="true"></span><span class="price">$32</span></div><p>Angel hair pasta aglio e olio with spinach.</p></li>
+          <li><div class="dish__top"><h3>Red &amp; Gold Beet Salad</h3><span class="dots" aria-hidden="true"></span><span class="price">$15</span></div><p>Red and golden beets over arugula with walnuts, goat cheese and balsamic reduction.</p></li>
+          <li><div class="dish__top"><h3>Cacio e Pepe</h3><span class="dots" aria-hidden="true"></span><span class="price">$25</span></div><p>Fresh fettuccini with Pecorino Romano and cracked black pepper.</p></li>
+          <li><div class="dish__top"><h3>&ldquo;It&rsquo;s So Gouda&rdquo; White Pizza</h3><span class="dots" aria-hidden="true"></span><span class="price">$18</span></div><p>Smoked Gouda, spinach, mushrooms and feta, finished with fresh basil.</p></li>
+          <li><div class="dish__top"><h3>La Pi&ugrave; Belle Ros&eacute;</h3><span class="dots" aria-hidden="true"></span><span class="price">$16 / $55</span></div><p>The featured rosé, by the glass or bottle.</p></li>
+          <li><div class="dish__top"><h3>Pumpkin Mousse Cheesecake</h3><span class="dots" aria-hidden="true"></span><span class="price">$12</span></div><p>Creamy pumpkin mousse cheesecake.</p></li>
+        </ul>
       </div>
     </div>
 
@@ -127,10 +160,12 @@
           </ul>
           <p><a class="textlink" href="#menu">Read the full menu with prices</a></p>
         </div>
-        <figure class="slot slot--tall" role="img" aria-label="Photo slot for a plated dish. No photo yet. The owner supplies this photo before launch.">
-          <svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><circle cx="60" cy="60" r="44" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="60" cy="60" r="30" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 5"/></svg>
-          <figcaption><strong>Photo slot</strong> A plated dish, shot at the table. Owner to supply.</figcaption>
-        </figure>
+        <div class="photo-grid">
+          <figure class="photo"><img src="img/burrata.webp" alt="Burrata plate with basil, olives, roasted red peppers and mushrooms" width="1400" height="933" loading="lazy"><figcaption>Burrata Plate</figcaption></figure>
+          <figure class="photo"><img src="img/shrimp-scampi.webp" alt="Shrimp scampi over angel hair with a grilled lemon" width="1400" height="933" loading="lazy"><figcaption>Shrimp Scampi</figcaption></figure>
+          <figure class="photo"><img src="img/spaghetti-meatballs.webp" alt="Spaghetti and meatballs in red sauce" width="1400" height="942" loading="lazy"><figcaption>Spaghetti and Meatballs</figcaption></figure>
+          <figure class="photo"><img src="img/pizza-bianco.webp" alt="A white pizza with colorful toppings on a blue plate" width="1400" height="933" loading="lazy"><figcaption>Pizza</figcaption></figure>
+        </div>
       </div>
     </div>
 
@@ -151,21 +186,26 @@
 
     <div class="band">
       <div class="wrap room">
-        <figure class="slot" role="img" aria-label="Photo slot for the dining room. No photo yet. The owner supplies this photo before launch.">
-          <svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect x="18" y="30" width="84" height="60" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M18 78 L48 54 L66 68 L80 58 L102 76" fill="none" stroke="currentColor" stroke-width="1"/></svg>
-          <figcaption><strong>Photo slot</strong> The dining room, set for dinner. Owner to supply.</figcaption>
-        </figure>
+        <figure class="photo photo--tall"><img src="img/goethe-manhattan.webp" alt="A Goethe Manhattan cocktail with cherries on the bar" width="1000" height="1400" loading="lazy"><figcaption>The Goethe Manhattan</figcaption></figure>
         <div class="room__text">
           <p class="eyebrow">The room</p>
-          <h2>First floor, Goethe Street</h2>
-          <p>Mario's Table is on the first floor of a Gold Coast highrise, near the corner of Dearborn and Goethe. The dining room has been renovated, and there is a full bar.</p>
-          <p>Chef Mario Stefanini runs the kitchen. In his words, the restaurant is there to serve the neighborhood.</p>
+          <h2>A cozy bar on Goethe Street</h2>
+          <p>Mario's Table is on the first floor of a Gold Coast highrise, near the corner of Dearborn and Goethe, with a full bar and a dining room that feels like a neighbor's.</p>
+          <p>The space is small, so the restaurant cannot fit strollers. Parties larger than six are booked by phone.</p>
           <p><a class="textlink" href="#visit">Hours, address and how to get here</a></p>
         </div>
-        <figure class="slot" role="img" aria-label="Photo slot for the entrance on Goethe Street. No photo yet. The owner supplies this photo before launch.">
-          <svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect x="38" y="24" width="44" height="72" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="74" cy="62" r="2.5" fill="currentColor"/><line x1="18" y1="96" x2="102" y2="96" stroke="currentColor" stroke-width="1"/></svg>
-          <figcaption><strong>Photo slot</strong> The entrance on Goethe Street. Owner to supply.</figcaption>
-        </figure>
+        <figure class="photo photo--tall"><img src="img/braised-polenta.webp" alt="A braised dish over creamy polenta with a dark sauce and microgreens" width="1111" height="1400" loading="lazy"><figcaption>From the kitchen</figcaption></figure>
+      </div>
+    </div>
+
+    <div class="band">
+      <div class="wrap catering-teaser">
+        <div>
+          <p class="eyebrow">Join &ldquo;our&rdquo; table</p>
+          <h2>Points and perks every visit</h2>
+          <p>The restaurant already runs a loyalty program on Toast. Here it gets a place on the home page instead of a line at the bottom.</p>
+        </div>
+        <a class="btn btn--green" href="https://www.toasttab.com/marios-table-21-w-goethe-suite-1-a/rewardsSignup" data-link="rewards" target="_blank" rel="noopener">Join the loyalty program</a>
       </div>
     </div>
 
@@ -194,6 +234,19 @@
         <a class="btn btn--green btn--sm" href="https://www.toasttab.com/local/order/marios-table-21-w-goethe-suite-1-a" data-link="toast" target="_blank" rel="noopener">Order pickup on Toast</a>
       </div>
     </div>
+    <div class="wrap">
+      <div class="strip" aria-label="Dishes from the kitchen">
+        <figure class="photo"><img src="img/veal-saltimbocca.webp" alt="Veal saltimbocca with prosciutto and sage over pasta" width="1400" height="933" loading="lazy"><figcaption>Veal Saltimbocca</figcaption></figure>
+        <figure class="photo"><img src="img/chicken-limone.webp" alt="Chicken limone with capers, lemon and roasted potatoes" width="1400" height="933" loading="lazy"><figcaption>Chicken Limone</figcaption></figure>
+        <figure class="photo"><img src="img/mussels.webp" alt="A bowl of mussels in white wine with parsley" width="1400" height="933" loading="lazy"><figcaption>Mussels in white wine</figcaption></figure>
+        <figure class="photo"><img src="img/shrimp-broccoli-shells.webp" alt="Pasta shells with shrimp and broccoli in a light cream sauce" width="1400" height="933" loading="lazy"><figcaption>Shells with shrimp and broccoli</figcaption></figure>
+        <figure class="photo"><img src="img/eggplant-caprese.webp" alt="Grilled eggplant caprese with tomato and mozzarella" width="1400" height="933" loading="lazy"><figcaption>Eggplant Caprese</figcaption></figure>
+        <figure class="photo"><img src="img/sausage-peppers.webp" alt="Sausage and peppers with onions" width="1400" height="933" loading="lazy"><figcaption>Sausage and Peppers</figcaption></figure>
+        <figure class="photo"><img src="img/grilled-fish.webp" alt="Grilled fish fillet with roasted vegetables" width="1169" height="1400" loading="lazy"><figcaption>From the grill</figcaption></figure>
+        <figure class="photo"><img src="img/beet-salad.webp" alt="Red and golden beet salad topped with greens and walnuts" width="1050" height="1400" loading="lazy"><figcaption>Beet salad</figcaption></figure>
+        <figure class="photo"><img src="img/dessert.webp" alt="A layered cake topped with a strawberry and chocolate drizzle" width="1400" height="933" loading="lazy"><figcaption>Dessert</figcaption></figure>
+      </div>
+    </div>
     <div class="chips-bar" id="chips-bar">
       <div class="wrap">
         <div class="chips" id="menu-chips" role="group" aria-label="Menu sections"></div>
@@ -212,13 +265,18 @@
       <div class="wrap reserve">
         <div class="reserve__intro">
           <p class="eyebrow">Reservations</p>
-          <h1 id="h-reserve" tabindex="-1">Ask for a table</h1>
-          <p class="lede">Tell us the night, the time and how many. The restaurant calls you back to confirm.</p>
+          <h1 id="h-reserve" tabindex="-1">Book a table</h1>
+          <p class="lede">Up to six guests, book online in a minute. Seven or more, send a request here and the restaurant calls you to set it up.</p>
+          <div class="booknow">
+            <p class="booknow__h">1 to 6 guests</p>
+            <p>Online booking runs on Toast, the system the restaurant already uses. Today it sits on a page named &ldquo;template-page-2&rdquo;. Here it is one tap from every page.</p>
+            <a class="btn btn--red" href="https://mariostable.com/template-page-2" data-link="reserve" target="_blank" rel="noopener">Book online on Toast</a>
+          </div>
         </div>
 
         <form class="check" id="reserve-form" novalidate aria-labelledby="reserve-title">
           <div class="check__head">
-            <p class="check__title" id="reserve-title">Table request</p>
+            <p class="check__title" id="reserve-title">Large party request, 7 or more</p>
             <p class="check__no" aria-hidden="true">No. 0021</p>
           </div>
           <div class="check__row">
@@ -252,26 +310,26 @@
 
         <div class="check check--done" id="reserve-done" hidden tabindex="-1">
           <div class="check__head">
-            <p class="check__title">Request saved</p>
+            <p class="check__title">Large party request saved</p>
             <p class="check__no" aria-hidden="true">No. 0021</p>
           </div>
           <p class="done__sum" id="reserve-summary"></p>
           <p>This is a concept, so the request was saved in this browser and was not sent. On the live site it would go to the restaurant, and they would call you to confirm.</p>
-          <p>To book a real table today, call <a href="tel:+13129440199" data-phone>(312) 944-0199</a>.</p>
+          <p>To set up a large party today, call <a href="tel:+13129440199" data-phone>(312) 944-0199</a>.</p>
           <button type="button" class="btn btn--ghost btn--block" id="reserve-again">Make another request</button>
         </div>
 
         <div class="reserve__how">
           <h2>How it works</h2>
           <ol class="steps">
-            <li>You send a request from this page.</li>
-            <li>It lands in the restaurant's staff inbox.</li>
-            <li>Someone calls the number you gave to confirm the table.</li>
+            <li>Six or fewer: book online on Toast and get a confirmation right away.</li>
+            <li>Seven or more: send the request from this page. It lands in the staff inbox.</li>
+            <li>The restaurant calls the number you gave to set up the table.</li>
           </ol>
-          <p>Nine guests or more, or need a table within the hour? Call <a href="tel:+13129440199" data-phone>(312) 944-0199</a>.</p>
+          <p>The restaurant cannot fit strollers. Need a table within the hour? Call <a href="tel:+13129440199" data-phone>(312) 944-0199</a>.</p>
           <div class="wired">
             <p class="wired__h">What is wired in this concept</p>
-            <p>The form checks your entry and saves it in this browser only. Nothing is sent to the restaurant, and no table is held. Availability is not shown because the concept is not connected to the restaurant's book.</p>
+            <p>The online booking button opens the restaurant's real Toast booking page. The large party form checks your entry and saves it in this browser only. Nothing is sent to the restaurant, and no table is held.</p>
           </div>
         </div>
       </div>
@@ -361,15 +419,17 @@
         </dl>
         <div class="btnrow">
           <a class="btn btn--green" href="https://www.google.com/maps/search/?api=1&amp;query=Mario%27s%20Table%2C%2021%20W%20Goethe%20St%2C%20Chicago%2C%20IL%2060610" data-link="directions" target="_blank" rel="noopener">Get directions</a>
-          <a class="btn btn--ghost" href="#reserve">Ask for a table</a>
+          <a class="btn btn--ghost" href="#reserve">Book a table</a>
         </div>
 
         <h2>Good to know</h2>
         <ul class="plain">
           <li>Full bar.</li>
-          <li>Pickup only. No delivery.</li>
+          <li>Pickup orders on Toast.</li>
           <li>Cash, Visa, Mastercard, American Express and Discover.</li>
-          <li>Reservations by request on this site or by phone.</li>
+          <li>Book online for up to 6. Seven or more by phone or the request form here.</li>
+          <li>No strollers, because the space is small.</li>
+          <li>Loyalty program on Toast: points and perks every visit.</li>
         </ul>
       </div>
       <div class="visit__col">
@@ -436,6 +496,7 @@
         <li><a href="#catering">Catering</a></li>
         <li><a href="#visit">Visit</a></li>
         <li><a href="https://www.toasttab.com/local/order/marios-table-21-w-goethe-suite-1-a" data-link="toast" target="_blank" rel="noopener">Order pickup on Toast</a></li>
+        <li><a href="https://www.toasttab.com/marios-table-21-w-goethe-suite-1-a/rewardsSignup" data-link="rewards" target="_blank" rel="noopener">Loyalty program</a></li>
       </ul>
     </nav>
   </div>
@@ -446,7 +507,7 @@
 
 <nav class="actionbar" aria-label="Quick actions">
   <a href="tel:+13129440199"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3h3l1.5 4.5-2 1.5a12 12 0 0 0 5.9 5.9l1.5-2 4.5 1.5v3A2.6 2.6 0 0 1 18.4 21 15.4 15.4 0 0 1 3 5.6 2.6 2.6 0 0 1 5.6 3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Call</span></a>
-  <a href="#reserve" class="actionbar__main"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 10h16M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Table</span></a>
+  <a href="#reserve" class="actionbar__main"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 10h16M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Book</span></a>
   <a href="https://www.toasttab.com/local/order/marios-table-21-w-goethe-suite-1-a" data-link="toast" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2ZM9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Pickup</span></a>
   <a href="https://www.google.com/maps/search/?api=1&amp;query=Mario%27s%20Table%2C%2021%20W%20Goethe%20St%2C%20Chicago%2C%20IL%2060610" data-link="directions" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="9.500" r="2.300" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Directions</span></a>
 </nav>
@@ -465,39 +526,39 @@
 
   <div class="concept__body">
     <div role="tabpanel" id="panel-today" aria-labelledby="tab-today" tabindex="0">
-      <p>A read of mariostable.com on December 4, 2026. Guests rate the restaurant well: 4.7 from 1,486 reviews on OpenTable and 4.4 from 210 on Tripadvisor, as shown that day. The notes below are about the website only.</p>
+      <p>A read of mariostable.com in a browser on December 5, 2026. The site runs on Toast and does a lot right: online ordering, online booking for up to six, a loyalty program, a specials board and good food photos. Guests rate the restaurant well: 4.7 from 1,486 reviews on OpenTable and 4.4 from 210 on Tripadvisor. The notes below are about how the site gets people to a table.</p>
       <ul>
-        <li><strong>What works.</strong> The phone number, the dinner hours and four signature dishes are on the home page. The Toast pickup menu is live, with prices.</li>
-        <li><strong>Booking.</strong> The home page says reservations are taken by phone or through OpenTable. OpenTable's page for Mario's Table says "Not available on OpenTable". A guest who goes that way cannot book, so the phone is the only path that works.</li>
-        <li><strong>Old notices.</strong> The page still leads with reopening news: dine-in is back, the dining room is newly renovated, delivery is closed.</li>
-        <li><strong>Menu.</strong> The home page text shows four dishes without prices. The full priced menu is on Toast.</li>
-        <li><strong>Address.</strong> No street address appeared in the home page text.</li>
-        <li><strong>Hours.</strong> The site and OpenTable say dinner runs to 10:30 pm. Toast stops pickup orders at 10:00 pm.</li>
+        <li><strong>Booking is buried.</strong> The online booking box sits low on a page whose address is &ldquo;template-page-2&rdquo;. The home page shows a small &ldquo;Check Availability&rdquo; card well below the first screen.</li>
+        <li><strong>Large parties get a phone number.</strong> Parties over six are told to call, with no way to ask online.</li>
+        <li><strong>The specials board is a separate page,</strong> so the week's dishes never meet the home page.</li>
+        <li><strong>Two-fer Tuesdays is a headline with no details.</strong></li>
+        <li><strong>Photos and dishes are apart.</strong> The best dish photos live in a gallery and sliders, not next to the menu.</li>
+        <li><strong>Mario is two sentences.</strong> The owner who is in the house most nights gets almost no space.</li>
       </ul>
-      <p><strong>The biggest leak:</strong> someone who wants a table tonight has to call, and the one online route the site names is closed.</p>
-      <p class="small">Limits of this read: the page was fetched as text only. Platform, photos, layout, link targets and how it looks on a phone were not checked, so there are no before screenshots here.</p>
+      <p><strong>The biggest leak:</strong> the restaurant already has online booking, but a guest has to find it. And a group of seven, often the biggest check of the night, can only call.</p>
     </div>
 
     <div role="tabpanel" id="panel-changed" aria-labelledby="tab-changed" tabindex="0" hidden>
       <ul>
-        <li><strong>A table request on the site.</strong> Date, time, guests, name and phone. It takes under a minute and lands in a staff inbox. The restaurant confirms by phone, the way it does now.</li>
-        <li><strong>The whole menu as text.</strong> 91 dishes, with the prices Toast shows, from the Toast pickup menu, grouped by course, with a search box.</li>
-        <li><strong>Pickup stays on Toast.</strong> One button on every page opens the restaurant's own Toast ordering page. Toast keeps the orders and the payments.</li>
-        <li><strong>Catering trays with prices</strong> and a short inquiry form.</li>
-        <li><strong>Hours, address and phone on every page,</strong> with an open or closed line that follows the clock in Chicago.</li>
-        <li><strong>A bar of four buttons on phones:</strong> call, table, pickup, directions.</li>
+        <li><strong>Book a table from the first screen.</strong> Pick the night, time and guests. Up to six opens the restaurant's own Toast booking. Seven or more becomes a request.</li>
+        <li><strong>A large party request online,</strong> for groups of seven or more. It lands in a staff inbox and the restaurant calls back, the way it does today.</li>
+        <li><strong>Mario up front,</strong> with his photo and his line about pulling up a seat at his table.</li>
+        <li><strong>The specials board on the home page,</strong> and a spot for Two-fer Tuesdays.</li>
+        <li><strong>The restaurant's own photos next to the dishes,</strong> on the home page and above the menu.</li>
+        <li><strong>The whole menu as text</strong> with a search box. Ordering, booking and loyalty stay on Toast.</li>
+        <li><strong>A bar of four buttons on phones:</strong> call, book, pickup, directions.</li>
         <li><strong>A staff inbox.</strong> Open the <a href="#admin" data-close-concept>demo inbox</a> to see what the forms save.</li>
       </ul>
-      <p class="small">Photos are marked as slots. No photos were available to this build, and stock photos would misrepresent the room.</p>
+      <p class="small">Photos are the restaurant's own, from mariostable.com, used for this preview only.</p>
     </div>
 
     <div role="tabpanel" id="panel-plan" aria-labelledby="tab-plan" tabindex="0" hidden>
       <ol>
         <li><strong>Fifteen minutes in person.</strong> Walk through this concept and the questions in the next tab.</li>
-        <li><strong>Photos.</strong> The owner sends photos, or Jason shoots the room, the entrance and six dishes in one visit.</li>
+        <li><strong>Photos.</strong> Use the restaurant's originals at full size, plus one shot of the room and the entrance.</li>
         <li><strong>Real inbox.</strong> Connect the forms to a small database with a staff login, and send an email or text when a request comes in.</li>
         <li><strong>Menu check.</strong> Confirm dine-in prices and descriptions with the kitchen. Agree who updates the menu when it changes.</li>
-        <li><strong>Launch on mariostable.com.</strong> Point the domain, remove the search engine block, add business details for Google.</li>
+        <li><strong>Launch on mariostable.com.</strong> Point the domain, keep Toast for ordering, booking and loyalty, remove the search engine block.</li>
       </ol>
       <div class="proposal">
         <p class="proposal__h">Jason's proposal, to adjust</p>
@@ -507,17 +568,14 @@
 
     <div role="tabpanel" id="panel-questions" aria-labelledby="tab-questions" tabindex="0" hidden>
       <ul>
-        <li>Is OpenTable gone for good? Would you rather confirm requests by phone call or by text?</li>
-        <li>What is the last seating, and the largest party you seat without a call?</li>
-        <li>Is closing time 10:30 pm, or 10:00 pm as Toast shows for pickup?</li>
+        <li>What is the largest party you book online, and who should get large party requests?</li>
+        <li>What is the deal on Two-fer Tuesdays?</li>
+        <li>Who updates the specials board each week, and would one place to edit it help?</li>
+        <li>What is the last seating?</li>
         <li>Are dine-in prices the same as the Toast pickup prices?</li>
-        <li>Do you still offer curbside pickup on request? Is delivery off for good?</li>
-        <li>OpenTable lists a corkage fee and BYO wine next to a full bar. Which is right today?</li>
-        <li>Do you still validate parking at the 1250 N Dearborn garage?</li>
         <li>Do you host private parties? Do you sell gift cards?</li>
         <li>How many people does a catering tray feed, and how much notice do you need?</li>
-        <li>What should the site say about your story: when you opened, and what you want people to know?</li>
-        <li>Who should get the alert when a request comes in?</li>
+        <li>Can we use your full-size photo files, and is there a good photo of the room?</li>
       </ul>
     </div>
   </div>

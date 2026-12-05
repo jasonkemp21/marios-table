@@ -15,9 +15,13 @@
     hours: [null, [16.5, 22.5], [16.5, 22.5], [16.5, 22.5], [16.5, 22.5], [16.5, 22.5], [16.5, 22.5]],
     /* Latest time offered in the table request form. Confirm last seating with the owner. */
     lastRequest: 21.5,
-    maxParty: 8,
+    /* Online booking on Toast covers 1 to onlineMax guests. Larger groups use the request form. */
+    onlineMax: 6,
+    maxParty: 20,
     links: {
       toast: "https://www.toasttab.com/local/order/marios-table-21-w-goethe-suite-1-a",
+      reserve: "https://mariostable.com/template-page-2",
+      rewards: "https://www.toasttab.com/marios-table-21-w-goethe-suite-1-a/rewardsSignup",
       directions: "https://www.google.com/maps/search/?api=1&query=Mario%27s%20Table%2C%2021%20W%20Goethe%20St%2C%20Chicago%2C%20IL%2060610"
     }
   };
@@ -365,12 +369,14 @@
         node.appendChild(opt);
       });
     });
-    ["#q-party", "#r-party"].forEach(function (sel) {
-      var node = $(sel);
+    [["#q-party", 1, 2], ["#r-party", SITE.onlineMax + 1, SITE.onlineMax + 1]].forEach(function (cfg) {
+      var node = $(cfg[0]);
       if (!node) { return; }
-      for (var n = 1; n <= SITE.maxParty; n++) {
-        var opt = el("option", { value: String(n) }, n === 1 ? "1 guest" : n + " guests");
-        if (n === 2) { opt.selected = true; }
+      for (var n = cfg[1]; n <= SITE.maxParty; n++) {
+        var label = n === 1 ? "1 guest" : n + " guests";
+        if (n === SITE.maxParty) { label = n + " or more guests"; }
+        var opt = el("option", { value: String(n) }, label);
+        if (n === cfg[2]) { opt.selected = true; }
         node.appendChild(opt);
       }
     });
@@ -419,6 +425,13 @@
       var err = checkDateTime(date, time);
       showError($("#q-error"), err);
       if (err) { return; }
+      if (parseInt($("#q-party").value, 10) <= SITE.onlineMax) {
+        /* Small parties book on the restaurant's own Toast page. */
+        window.open(SITE.links.reserve, "_blank", "noopener");
+        showError($("#q-error"), "");
+        $("#q-fine").textContent = "Opened the restaurant's Toast booking in a new tab. If nothing opened, use the Book online button on the Reserve page.";
+        return;
+      }
       $("#r-date").value = date;
       $("#r-time").value = $("#q-time").value;
       $("#r-party").value = $("#q-party").value;
@@ -568,7 +581,7 @@
     $("#admin-sample").addEventListener("click", function () {
       var date = chicagoNow().iso;
       for (var i = 0; i < 8 && !SITE.hours[dayOfIso(date)]; i++) { date = addDays(date, 1); }
-      addToInbox({ type: "table", date: date, time: 19, party: 4, name: "Sample Guest", phone: "(312) 555-0100", notes: "Sample entry made with the button above.", sample: true });
+      addToInbox({ type: "table", date: date, time: 19, party: 9, name: "Sample Guest", phone: "(312) 555-0100", notes: "Sample entry made with the button above.", sample: true });
       paintInbox();
     });
 

@@ -453,3 +453,32 @@ body { padding-bottom: calc(58px + env(safe-area-inset-bottom, 0px)); }
   .tabs { padding: 0 12px; }
   .tabs [role="tab"] { padding: 0 9px; font-size: 0.875rem; }
 }
+
+/* Photos: the restaurant's own pictures from mariostable.com (preview only, see README). */
+.photo { margin: 0; display: grid; gap: 8px; align-content: start; }
+.photo img { display: block; width: 100%; max-width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; background: var(--check); border: 1px solid var(--rule); }
+.photo figcaption { font-size: var(--step--1); color: var(--ink-soft); }
+.photo--wide img { aspect-ratio: 1102 / 775; }
+.photo--tall img { aspect-ratio: 4 / 5; }
+
+.photo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-content: start; }
+
+.band--story { background: var(--paper); border-bottom: 1px solid var(--rule); }
+.story { display: grid; gap: 24px; }
+.story__text { display: grid; gap: 14px; align-content: center; }
+.story__text p { max-width: 56ch; }
+@media (min-width: 860px) { .story { grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 48px; align-items: center; } }
+
+.specials { display: grid; gap: 24px; }
+.specials__head { display: grid; gap: 12px; align-content: start; }
+.specials__list { border-top-color: var(--pomodoro); }
+.tuesday { padding: 12px 14px; background: var(--paper); border-left: 3px solid var(--pomodoro); max-width: 40ch; }
+@media (min-width: 860px) { .specials { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 56px; } }
+
+.strip { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(200px, 30%); gap: 12px; overflow-x: auto; padding-block: 8px 16px; scroll-snap-type: x mandatory; }
+.strip .photo { scroll-snap-align: start; }
+@media (max-width: 560px) { .strip { grid-auto-columns: 72%; } }
+
+.booknow { display: grid; gap: 10px; padding: 16px; background: var(--paper); border: 1px solid var(--rule); border-left: 4px solid var(--pomodoro); }
+.booknow__h { font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.8125rem; color: var(--pomodoro); }
+.booknow .btn { justify-self: start; }
