@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mario's Table website concept</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Concept redesign for Mario's Table, an Italian restaurant at 21 W Goethe St in Chicago's Gold Coast. Not the restaurant's live site.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500;1,6..96,700&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<a class="skip" href="#home" id="skip-link">Skip to content</a>
+
+<div class="concept-strip" role="note" aria-label="Concept notice">
+  <div class="wrap concept-strip__in">
+    <p>Concept by Jason Kemp. Not the business's live site. Nothing here books or charges.</p>
+    <button type="button" class="linkbtn" id="open-concept" aria-haspopup="dialog">About this concept</button>
+  </div>
+</div>
+
+<header class="site-header" id="site-header">
+  <div class="wrap site-header__in">
+    <a class="wordmark" href="#home" aria-label="Mario's Table, home">Mario's <span>Table</span></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#menu" data-nav="menu">Menu</a>
+      <a href="#reserve" data-nav="reserve">Reserve</a>
+      <a href="#catering" data-nav="catering">Catering</a>
+      <a href="#visit" data-nav="visit">Visit</a>
+    </nav>
+    <div class="site-header__side">
+      <a class="phone" href="tel:+13129440199" data-phone>(312) 944-0199</a>
+      <a class="btn btn--red btn--sm" href="#reserve">Ask for a table</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HOME -->
+  <section class="view" data-view="home" aria-labelledby="h-home">
+    <div class="hero">
+      <div class="wrap hero__in">
+        <div class="card-menu">
+          <p class="eyebrow">Gold Coast, Chicago</p>
+          <h1 id="h-home" tabindex="-1">Mario's <em>Table</em></h1>
+          <p class="lede">Italian dinner at 21 W Goethe Street, cooked by chef Mario Stefanini. Pastas, veal, seafood, pizza and a full bar, Monday to Saturday.</p>
+          <p class="status" data-status aria-live="polite">Dinner Monday to Saturday, 4:30 pm to 10:30 pm</p>
+          <div class="btnrow">
+            <a class="btn btn--green" href="#menu">See the menu</a>
+            <a class="btn btn--ghost" href="https://www.toasttab.com/local/order/marios-table-21-w-goethe-suite-1-a" data-link="toast" target="_blank" rel="noopener">Order pickup</a>
+          </div>
+        </div>
+
+        <form class="check check--quick" id="quick-form" novalidate aria-labelledby="quick-title">
+          <div class="check__head">
+            <p class="check__title" id="quick-title">Ask for a table</p>
+            <p class="check__no" aria-hidden="true">No. 0021</p>
+          </div>
+          <div class="check__row">
+            <label for="q-date">Date</label>
+            <input type="date" id="q-date" name="date" required>
+          </div>
+          <div class="check__row">
+            <label for="q-party">Guests</label>
+            <select id="q-party" name="party"></select>
+          </div>
+          <div class="check__row">
+            <label for="q-time">Time</label>
+            <select id="q-time" name="time"></select>
+          </div>
+          <p class="check__error" id="q-error" role="alert" hidden></p>
+          <button type="submit" class="btn btn--red btn--block">Next: your name and number</button>
+          <p class="check__fine">A request, not a confirmed booking. The restaurant confirms by phone.</p>
+        </form>
+      </div>
+    </div>
+
+    <div class="band band--facts">
+      <div class="wrap facts">
+        <div class="fact">
+          <p class="fact__k">Dinner</p>
+          <p class="fact__v">Monday to Saturday<br>4:30 pm to 10:30 pm</p>
+        </div>
+        <div class="fact">
+          <p class="fact__k">Sunday</p>
+          <p class="fact__v">Closed</p>
+        </div>
+        <div class="fact">
+          <p class="fact__k">Phone</p>
+          <p class="fact__v"><a href="tel:+13129440199" data-phone>(312) 944-0199</a></p>
+        </div>
+        <div class="fact">
+          <p class="fact__k">Address</p>
+          <p class="fact__v">21 W Goethe St, Suite 1-A<br>Chicago, IL 60610</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="band">
+      <div class="wrap split">
+        <div class="split__text">
+          <p class="eyebrow">From the kitchen</p>
+          <h2>Four plates the restaurant puts first</h2>
+          <ul class="dishes">
+            <li>
+              <div class="dish__top"><h3>Burrata Plate</h3><span class="dots" aria-hidden="true"></span><span class="price">$27.00</span></div>
+              <p>Fresh burrata with sliced dried figs, roasted red peppers, Mediterranean olives and a balsamic reduction.</p>
+            </li>
+            <li>
+              <div class="dish__top"><h3>Shrimp Scampi</h3><span class="dots" aria-hidden="true"></span><span class="price">$37.00</span></div>
+              <p>Garlic shrimp, gently broiled, over angel hair aglio olio.</p>
+            </li>
+            <li>
+              <div class="dish__top"><h3>Spaghetti and Meatballs</h3><span class="dots" aria-hidden="true"></span><span class="price">$17.76</span></div>
+              <p>The traditional plate, served with warm Italian bread.</p>
+            </li>
+            <li>
+              <div class="dish__top"><h3>Pizza</h3><span class="dots" aria-hidden="true"></span><span class="price">from $12.50</span></div>
+              <p>Margherita, Primavera, Grilled Chicken Pesto and a Special White Pizza, among others.</p>
+            </li>
+          </ul>
+          <p><a class="textlink" href="#menu">Read the full menu with prices</a></p>
+        </div>
+        <figure class="slot slot--tall" role="img" aria-label="Photo slot for a plated dish. No photo yet. The owner supplies this photo before launch.">
+          <svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><circle cx="60" cy="60" r="44" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="60" cy="60" r="30" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 5"/></svg>
+          <figcaption><strong>Photo slot</strong> A plated dish, shot at the table. Owner to supply.</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="band band--green">
+      <div class="wrap pickup">
+        <div>
+          <p class="eyebrow eyebrow--light">Pickup</p>
+          <h2>Dinner to carry home</h2>
+          <p>Order pickup Monday to Saturday, 4:30 pm to 10:00 pm. Pickup only. The restaurant does not deliver.</p>
+          <p class="small">Ordering and payment happen on Toast, the system the restaurant already uses. This button opens the restaurant's Toast page.</p>
+        </div>
+        <div class="pickup__cta">
+          <a class="btn btn--paper" href="https://www.toasttab.com/local/order/marios-table-21-w-goethe-suite-1-a" data-link="toast" target="_blank" rel="noopener">Order pickup on Toast</a>
+          <p class="small">Or call <a href="tel:+13129440199" data-phone>(312) 944-0199</a></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="band">
+      <div class="wrap room">
+        <figure class="slot" role="img" aria-label="Photo slot for the dining room. No photo yet. The owner supplies this photo before launch.">
+          <svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect x="18" y="30" width="84" height="60" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M18 78 L48 54 L66 68 L80 58 L102 76" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+          <figcaption><strong>Photo slot</strong> The dining room, set for dinner. Owner to supply.</figcaption>
+        </figure>
+        <div class="room__text">
+          <p class="eyebrow">The room</p>
+          <h2>First floor, Goethe Street</h2>
+          <p>Mario's Table is on the first floor of a Gold Coast highrise, near the corner of Dearborn and Goethe. The dining room has been renovated, and there is a full bar.</p>
+          <p>Chef Mario Stefanini runs the kitchen. In his words, the restaurant is there to serve the neighborhood.</p>
+          <p><a class="textlink" href="#visit">Hours, address and how to get here</a></p>
+        </div>
+        <figure class="slot" role="img" aria-label="Photo slot for the entrance on Goethe Street. No photo yet. The owner supplies this photo before launch.">
+          <svg viewBox="0 0 120 120" aria-hidden="true" focusable="false"><rect x="38" y="24" width="44" height="72" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="74" cy="62" r="2.5" fill="currentColor"/><line x1="18" y1="96" x2="102" y2="96" stroke="currentColor" stroke-width="1"/></svg>
+          <figcaption><strong>Photo slot</strong> The entrance on Goethe Street. Owner to supply.</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="band band--check">
+      <div class="wrap catering-teaser">
+        <div>
+          <p class="eyebrow">Catering trays</p>
+          <h2>Feeding the office or the family</h2>
+          <p>Fifteen trays, from Mashed Potato at $40 to Veal Parm at $70. Chicken Parm, Baked Penne, Sausage and Pepper, Mario's Salad and more.</p>
+        </div>
+        <a class="btn btn--green" href="#catering">See the trays</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="view" data-view="menu" aria-labelledby="h-menu" hidden>
+    <div class="wrap pagehead">
+      <p class="eyebrow">Dinner menu</p>
+      <h1 id="h-menu" tabindex="-1">The menu</h1>
+      <p class="lede">Every dish in one place, as text you can read on a phone.</p>
+      <p class="note">Names and prices come from the restaurant's Toast pickup menu, read December 4, 2026. Dine-in prices may differ. Where no price is shown, Toast did not list a single price.</p>
+      <div class="menu-tools">
+        <label class="sr" for="menu-filter">Find a dish</label>
+        <input type="search" id="menu-filter" placeholder="Find a dish, for example vesuvio" autocomplete="off">
+        <a class="btn btn--green btn--sm" href="https://www.toasttab.com/local/order/marios-table-21-w-goethe-suite-1-a" data-link="toast" target="_blank" rel="noopener">Order pickup on Toast</a>
+      </div>
+    </div>
+    <div class="chips-bar" id="chips-bar">
+      <div class="wrap">
+        <div class="chips" id="menu-chips" role="group" aria-label="Menu sections"></div>
+      </div>
+    </div>
+    <div class="wrap">
+      <p class="empty" id="menu-empty" hidden>No dish matches that. Try a shorter word, or clear the box.</p>
+      <div id="menu-sections" class="menu-sections"></div>
+      <noscript><p class="note">The menu list needs JavaScript. Call (312) 944-0199 or open the Toast pickup menu.</p></noscript>
+    </div>
+  </section>
+
+  <!-- RESERVE -->
+  <section class="view" data-view="reserve" aria-labelledby="h-reserve" hidden>
+    <div class="hero hero--plain">
+      <div class="wrap reserve">
+        <div class="reserve__intro">
+          <p class="eyebrow">Reservations</p>
+          <h1 id="h-reserve" tabindex="-1">Ask for a table</h1>
+          <p class="lede">Tell us the night, the time and how many. The restaurant calls you back to confirm.</p>
+        </div>
+
+        <form class="check" id="reserve-form" novalidate aria-labelledby="reserve-title">
+          <div class="check__head">
+            <p class="check__title" id="reserve-title">Table request</p>
+            <p class="check__no" aria-hidden="true">No. 0021</p>
+          </div>
+          <div class="check__row">
+            <label for="r-date">Date</label>
+            <input type="date" id="r-date" name="date" required>
+          </div>
+          <div class="check__row">
+            <label for="r-time">Time</label>
+            <select id="r-time" name="time" required></select>
+          </div>
+          <div class="check__row">
+            <label for="r-party">Guests</label>
+            <select id="r-party" name="party" required></select>
+          </div>
+          <div class="check__row">
+            <label for="r-name">Name</label>
+            <input type="text" id="r-name" name="name" autocomplete="name" required>
+          </div>
+          <div class="check__row">
+            <label for="r-phone">Phone</label>
+            <input type="tel" id="r-phone" name="phone" autocomplete="tel" inputmode="tel" required>
+          </div>
+          <div class="check__row check__row--stack">
+            <label for="r-notes">Anything we should know <span class="opt">(optional)</span></label>
+            <textarea id="r-notes" name="notes" rows="2"></textarea>
+          </div>
+          <p class="check__error" id="r-error" role="alert" hidden></p>
+          <button type="submit" class="btn btn--red btn--block">Send request</button>
+          <p class="check__fine">Demo form. Nothing here books or charges.</p>
+        </form>
+
+        <div class="check check--done" id="reserve-done" hidden tabindex="-1">
+          <div class="check__head">
+            <p class="check__title">Request saved</p>
+            <p class="check__no" aria-hidden="true">No. 0021</p>
+          </div>
+          <p class="done__sum" id="reserve-summary"></p>
+          <p>This is a concept, so the request was saved in this browser and was not sent. On the live site it would go to the restaurant, and they would call you to confirm.</p>
+          <p>To book a real table today, call <a href="tel:+13129440199" data-phone>(312) 944-0199</a>.</p>
+          <button type="button" class="btn btn--ghost btn--block" id="reserve-again">Make another request</button>
+        </div>
+
+        <div class="reserve__how">
+          <h2>How it works</h2>
+          <ol class="steps">
+            <li>You send a request from this page.</li>
+            <li>It lands in the restaurant's staff inbox.</li>
+            <li>Someone calls the number you gave to confirm the table.</li>
+          </ol>
+          <p>Nine guests or more, or need a table within the hour? Call <a href="tel:+13129440199" data-phone>(312) 944-0199</a>.</p>
+          <div class="wired">
+            <p class="wired__h">What is wired in this concept</p>
+            <p>The form checks your entry and saves it in this browser only. Nothing is sent to the restaurant, and no table is held. Availability is not shown because the concept is not connected to the restaurant's book.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATERING -->
+  <section class="view" data-view="catering" aria-labelledby="h-catering" hidden>
+    <div class="wrap pagehead">
+      <p class="eyebrow">Catering</p>
+      <h1 id="h-catering" tabindex="-1">Trays for a crowd</h1>
+      <p class="lede">The dishes from the dining room, packed in trays for pickup.</p>
+      <p class="note">Tray names and prices come from the restaurant's Toast menu, read December 4, 2026. Tray sizes were not listed there, so ask when you call.</p>
+    </div>
+    <div class="wrap catering">
+      <div class="catering__list">
+        <h2 class="sr">Tray list</h2>
+        <ul class="menu-list" id="tray-list"></ul>
+      </div>
+      <div class="catering__side">
+        <form class="check" id="catering-form" novalidate aria-labelledby="catering-title">
+          <div class="check__head">
+            <p class="check__title" id="catering-title">Catering inquiry</p>
+            <p class="check__no" aria-hidden="true">No. 0021</p>
+          </div>
+          <div class="check__row">
+            <label for="c-name">Name</label>
+            <input type="text" id="c-name" name="name" autocomplete="name" required>
+          </div>
+          <div class="check__row">
+            <label for="c-phone">Phone</label>
+            <input type="tel" id="c-phone" name="phone" autocomplete="tel" inputmode="tel" required>
+          </div>
+          <div class="check__row">
+            <label for="c-date">Pickup date</label>
+            <input type="date" id="c-date" name="date" required>
+          </div>
+          <div class="check__row">
+            <label for="c-count">People</label>
+            <input type="number" id="c-count" name="count" min="1" max="500" inputmode="numeric" required>
+          </div>
+          <div class="check__row check__row--stack">
+            <label for="c-trays">Trays you have in mind <span class="opt">(optional)</span></label>
+            <textarea id="c-trays" name="trays" rows="2"></textarea>
+          </div>
+          <p class="check__error" id="c-error" role="alert" hidden></p>
+          <button type="submit" class="btn btn--red btn--block">Send inquiry</button>
+          <p class="check__fine">Demo form. Nothing is sent or charged.</p>
+        </form>
+        <div class="check check--done" id="catering-done" hidden tabindex="-1">
+          <div class="check__head">
+            <p class="check__title">Inquiry saved</p>
+            <p class="check__no" aria-hidden="true">No. 0021</p>
+          </div>
+          <p class="done__sum" id="catering-summary"></p>
+          <p>This is a concept, so the inquiry was saved in this browser and was not sent. To place a real catering order, call <a href="tel:+13129440199" data-phone>(312) 944-0199</a>.</p>
+          <button type="button" class="btn btn--ghost btn--block" id="catering-again">Start another inquiry</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="view" data-view="visit" aria-labelledby="h-visit" hidden>
+    <div class="wrap pagehead">
+      <p class="eyebrow">Visit</p>
+      <h1 id="h-visit" tabindex="-1">Find the table</h1>
+      <p class="lede">21 W Goethe Street, Suite 1-A, on the first floor. Near Dearborn and Goethe in the Gold Coast.</p>
+      <p class="status" data-status aria-live="polite">Dinner Monday to Saturday, 4:30 pm to 10:30 pm</p>
+    </div>
+    <div class="wrap visit">
+      <div class="visit__col">
+        <h2>Hours</h2>
+        <table class="hours" data-hours>
+          <caption class="sr">Dinner hours by day</caption>
+          <tbody>
+            <tr><th scope="row">Monday to Saturday</th><td>4:30 pm to 10:30 pm</td></tr>
+            <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+          </tbody>
+        </table>
+        <p class="small">Pickup orders on Toast run 4:30 pm to 10:00 pm.</p>
+
+        <h2>Contact</h2>
+        <dl class="contact">
+          <div><dt>Phone</dt><dd><a href="tel:+13129440199" data-phone>(312) 944-0199</a> <button type="button" class="copy" data-copy="(312) 944-0199">Copy</button></dd></div>
+          <div><dt>Address</dt><dd>21 W Goethe St, Suite 1-A, Chicago, IL 60610 <button type="button" class="copy" data-copy="21 W Goethe St, Suite 1-A, Chicago, IL 60610">Copy</button></dd></div>
+        </dl>
+        <div class="btnrow">
+          <a class="btn btn--green" href="https://www.google.com/maps/search/?api=1&amp;query=Mario%27s%20Table%2C%2021%20W%20Goethe%20St%2C%20Chicago%2C%20IL%2060610" data-link="directions" target="_blank" rel="noopener">Get directions</a>
+          <a class="btn btn--ghost" href="#reserve">Ask for a table</a>
+        </div>
+
+        <h2>Good to know</h2>
+        <ul class="plain">
+          <li>Full bar.</li>
+          <li>Pickup only. No delivery.</li>
+          <li>Cash, Visa, Mastercard, American Express and Discover.</li>
+          <li>Reservations by request on this site or by phone.</li>
+        </ul>
+      </div>
+      <div class="visit__col">
+        <figure class="map">
+          <svg viewBox="0 0 400 320" role="img" aria-labelledby="map-title map-desc">
+            <title id="map-title">Sketch map of the block</title>
+            <desc id="map-desc">Mario's Table is on the south side of Goethe Street between State Street and Dearborn Street.</desc>
+            <rect x="0" y="0" width="400" height="320" class="map__ground"/>
+            <rect x="0" y="118" width="400" height="34" class="map__street"/>
+            <rect x="92" y="0" width="34" height="320" class="map__street"/>
+            <rect x="296" y="0" width="34" height="320" class="map__street"/>
+            <text x="14" y="140" class="map__label">W Goethe St</text>
+            <text x="109" y="300" class="map__label map__label--v" transform="rotate(-90 109 300)">N Dearborn St</text>
+            <text x="313" y="300" class="map__label map__label--v" transform="rotate(-90 313 300)">N State St</text>
+            <rect x="196" y="160" width="62" height="46" class="map__bldg"/>
+            <circle cx="227" cy="183" r="9" class="map__pin"/>
+            <text x="227" y="228" text-anchor="middle" class="map__name">Mario's Table</text>
+            <text x="227" y="246" text-anchor="middle" class="map__addr">21 W Goethe St</text>
+            <g class="map__north"><path d="M368 44 L374 62 L368 57 L362 62 Z"/><text x="368" y="36" text-anchor="middle" class="map__label">N</text></g>
+          </svg>
+          <figcaption>Sketch, not to scale. The restaurant is on Goethe between State and Dearborn.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ADMIN (hidden staff inbox, demo) -->
+  <section class="view" data-view="admin" aria-labelledby="h-admin" hidden>
+    <div class="wrap pagehead">
+      <p class="eyebrow">Staff only</p>
+      <h1 id="h-admin" tabindex="-1">Demo inbox</h1>
+      <p class="lede">Table requests and catering inquiries from the forms on this site.</p>
+      <p class="note">This is a demo inbox with no login. It shows only what was entered in this browser. On the live site it sits behind a real staff login, and new requests would also alert the restaurant by email or text.</p>
+      <div class="btnrow">
+        <button type="button" class="btn btn--green btn--sm" id="admin-sample">Add a sample request</button>
+        <button type="button" class="btn btn--ghost btn--sm" id="admin-clear">Clear inbox</button>
+      </div>
+      <p class="small" id="admin-count" aria-live="polite"></p>
+    </div>
+    <div class="wrap">
+      <div class="inbox" id="inbox"></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap site-footer__in">
+    <div>
+      <p class="wordmark wordmark--foot">Mario's <span>Table</span></p>
+      <p>21 W Goethe St, Suite 1-A<br>Chicago, IL 60610</p>
+      <p><a href="tel:+13129440199" data-phone>(312) 944-0199</a></p>
+    </div>
+    <div>
+      <p class="foot__h">Dinner</p>
+      <p>Monday to Saturday<br>4:30 pm to 10:30 pm</p>
+      <p>Closed Sunday</p>
+    </div>
+    <nav aria-label="Footer">
+      <p class="foot__h">Pages</p>
+      <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#reserve">Reserve</a></li>
+        <li><a href="#catering">Catering</a></li>
+        <li><a href="#visit">Visit</a></li>
+        <li><a href="https://www.toasttab.com/local/order/marios-table-21-w-goethe-suite-1-a" data-link="toast" target="_blank" rel="noopener">Order pickup on Toast</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="wrap site-footer__note">
+    <p>Concept by Jason Kemp. Not the business's live site. Nothing here books or charges.</p>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Quick actions">
+  <a href="tel:+13129440199"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3h3l1.5 4.5-2 1.5a12 12 0 0 0 5.9 5.9l1.5-2 4.5 1.5v3A2.6 2.6 0 0 1 18.4 21 15.4 15.4 0 0 1 3 5.6 2.6 2.6 0 0 1 5.6 3Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Call</span></a>
+  <a href="#reserve" class="actionbar__main"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M4 10h16M8 3v4M16 3v4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Table</span></a>
+  <a href="https://www.toasttab.com/local/order/marios-table-21-w-goethe-suite-1-a" data-link="toast" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2ZM9 8V6a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg><span>Pickup</span></a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=Mario%27s%20Table%2C%2021%20W%20Goethe%20St%2C%20Chicago%2C%20IL%2060610" data-link="directions" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="9.500" r="2.300" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Directions</span></a>
+</nav>
+
+<dialog class="concept" id="concept" aria-labelledby="concept-title">
+  <div class="concept__head">
+    <h2 id="concept-title">About this concept</h2>
+    <button type="button" class="concept__close" id="close-concept" aria-label="Close">Close</button>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Concept notes">
+    <button type="button" role="tab" id="tab-today" aria-controls="panel-today" aria-selected="true">Today</button>
+    <button type="button" role="tab" id="tab-changed" aria-controls="panel-changed" aria-selected="false" tabindex="-1">What changed</button>
+    <button type="button" role="tab" id="tab-plan" aria-controls="panel-plan" aria-selected="false" tabindex="-1">Plan</button>
+    <button type="button" role="tab" id="tab-questions" aria-controls="panel-questions" aria-selected="false" tabindex="-1">Questions</button>
+  </div>
+
+  <div class="concept__body">
+    <div role="tabpanel" id="panel-today" aria-labelledby="tab-today" tabindex="0">
+      <p>A read of mariostable.com on December 4, 2026. Guests rate the restaurant well: 4.7 from 1,486 reviews on OpenTable and 4.4 from 210 on Tripadvisor, as shown that day. The notes below are about the website only.</p>
+      <ul>
+        <li><strong>What works.</strong> The phone number, the dinner hours and four signature dishes are on the home page. The Toast pickup menu is live, with prices.</li>
+        <li><strong>Booking.</strong> The home page says reservations are taken by phone or through OpenTable. OpenTable's page for Mario's Table says "Not available on OpenTable". A guest who goes that way cannot book, so the phone is the only path that works.</li>
+        <li><strong>Old notices.</strong> The page still leads with reopening news: dine-in is back, the dining room is newly renovated, delivery is closed.</li>
+        <li><strong>Menu.</strong> The home page text shows four dishes without prices. The full priced menu is on Toast.</li>
+        <li><strong>Address.</strong> No street address appeared in the home page text.</li>
+        <li><strong>Hours.</strong> The site and OpenTable say dinner runs to 10:30 pm. Toast stops pickup orders at 10:00 pm.</li>
+      </ul>
+      <p><strong>The biggest leak:</strong> someone who wants a table tonight has to call, and the one online route the site names is closed.</p>
+      <p class="small">Limits of this read: the page was fetched as text only. Platform, photos, layout, link targets and how it looks on a phone were not checked, so there are no before screenshots here.</p>
+    </div>
+
+    <div role="tabpanel" id="panel-changed" aria-labelledby="tab-changed" tabindex="0" hidden>
+      <ul>
+        <li><strong>A table request on the site.</strong> Date, time, guests, name and phone. It takes under a minute and lands in a staff inbox. The restaurant confirms by phone, the way it does now.</li>
+        <li><strong>The whole menu as text.</strong> 91 dishes, with the prices Toast shows, from the Toast pickup menu, grouped by course, with a search box.</li>
+        <li><strong>Pickup stays on Toast.</strong> One button on every page opens the restaurant's own Toast ordering page. Toast keeps the orders and the payments.</li>
+        <li><strong>Catering trays with prices</strong> and a short inquiry form.</li>
+        <li><strong>Hours, address and phone on every page,</strong> with an open or closed line that follows the clock in Chicago.</li>
+        <li><strong>A bar of four buttons on phones:</strong> call, table, pickup, directions.</li>
+        <li><strong>A staff inbox.</strong> Open the <a href="#admin" data-close-concept>demo inbox</a> to see what the forms save.</li>
+      </ul>
+      <p class="small">Photos are marked as slots. No photos were available to this build, and stock photos would misrepresent the room.</p>
+    </div>
+
+    <div role="tabpanel" id="panel-plan" aria-labelledby="tab-plan" tabindex="0" hidden>
+      <ol>
+        <li><strong>Fifteen minutes in person.</strong> Walk through this concept and the questions in the next tab.</li>
+        <li><strong>Photos.</strong> The owner sends photos, or Jason shoots the room, the entrance and six dishes in one visit.</li>
+        <li><strong>Real inbox.</strong> Connect the forms to a small database with a staff login, and send an email or text when a request comes in.</li>
+        <li><strong>Menu check.</strong> Confirm dine-in prices and descriptions with the kitchen. Agree who updates the menu when it changes.</li>
+        <li><strong>Launch on mariostable.com.</strong> Point the domain, remove the search engine block, add business details for Google.</li>
+      </ol>
+      <div class="proposal">
+        <p class="proposal__h">Jason's proposal, to adjust</p>
+        <p>One flat fee to build and launch, with part of it taken as dinner credit if that suits the restaurant. After launch, a small monthly amount covers hosting, menu edits and the inbox. No long contract.</p>
+      </div>
+    </div>
+
+    <div role="tabpanel" id="panel-questions" aria-labelledby="tab-questions" tabindex="0" hidden>
+      <ul>
+        <li>Is OpenTable gone for good? Would you rather confirm requests by phone call or by text?</li>
+        <li>What is the last seating, and the largest party you seat without a call?</li>
+        <li>Is closing time 10:30 pm, or 10:00 pm as Toast shows for pickup?</li>
+        <li>Are dine-in prices the same as the Toast pickup prices?</li>
+        <li>Do you still offer curbside pickup on request? Is delivery off for good?</li>
+        <li>OpenTable lists a corkage fee and BYO wine next to a full bar. Which is right today?</li>
+        <li>Do you still validate parking at the 1250 N Dearborn garage?</li>
+        <li>Do you host private parties? Do you sell gift cards?</li>
+        <li>How many people does a catering tray feed, and how much notice do you need?</li>
+        <li>What should the site say about your story: when you opened, and what you want people to know?</li>
+        <li>Who should get the alert when a request comes in?</li>
+      </ul>
+    </div>
+  </div>
+</dialog>
+
+<script src="js/site.js"></script>
+</body>
+</html>
